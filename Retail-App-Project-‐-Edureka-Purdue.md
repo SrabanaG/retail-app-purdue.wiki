@@ -21,4 +21,12 @@
 * Ansible Deployment : https://drive.google.com/file/d/1AuO-xKEsvmaGrZx9IodOh3i-0S2t-6p8/view?usp=sharing
 
 ## 5. Prometheus + Grafana Monitoring
-- 
+* Successful integration of Prometheus and Node Exporter: https://drive.google.com/file/d/1QrRibE3RweFUFm07eO_yM9WfcdaK-Nh3/view?usp=sharing
+* Node Exporter Running Successfully: https://drive.google.com/file/d/16pNP_q9zCSeHAkr_A9qERU2LGfA4wJjS/view?usp=sharing
+* Prometheus collecting node exporter data: https://drive.google.com/file/d/1Q3sv28VDIsFRieaTBBooSYVK_ohNH4Js/view?usp=sharing
+* Node exporter is up: https://drive.google.com/file/d/1SFEvnUPZCuWRdz7FfrEkMZq3zjcLAxCD/view?usp=sharing
+* PromQl data fetch for Grafana: https://drive.google.com/file/d/1BoAGLxmAoeFS7SbOnq5p338Y-NjvpC1D/view?usp=sharing
+* PromQl data fetch for Grafana: https://drive.google.com/file/d/1ogIk-6eimqQykHCyfBtLm5dZADt0APxA/view?usp=sharing
+* Grafana Dashboard: https://drive.google.com/file/d/1WyUrsZ_QMMEp0aYo85hK2r3oQSVUBgyz/view?usp=sharing
+* Prometheus.yml: https://drive.google.com/file/d/1ZQxtPLowPCANMpmsWm1rTKypn0OEVt1m/view?usp=sharing
+
